@@ -777,6 +777,7 @@ OS - OpenSource
 - [dbpedia](http://dbpedia.org/ontology/)
 - [Compare the Cloud Vocabulary](https://www.comparethecloud.net/vocab/) - CC BY 4.0 SKOS thesaurus of 1,002 business-technology concepts with dereferenceable IRIs, full dumps and IPTC Media Topic mappings.
 - [particles](https://linkedparticles.org/vocab/?utm_source=awesome&utm_medium=list&utm_campaign=semantalytics-semantic-web) - Vocabulary for claims that must stay checkable: each claim carries its source, the time it was asserted, a typed uncertainty and explicit supersession links, published with SHACL shapes and a JSON-LD context that resolve at their own IRIs.
+- [agsc](https://agenticsystemcore.com/ns/1.1.0/) - OWL 2 RL vocabulary for typed links between Markdown knowledge items, with SKOS and SHACL views.
 
 
 ### Educational
