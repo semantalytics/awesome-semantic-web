@@ -1370,6 +1370,7 @@ See https://github.com/validatingrdf/validatingrdf.github.io/wiki/Updated-list-o
 - [BabelNet](https://babelnet.org)
 - [TNNT](https://w3id.org/kgcp/MEL-TNNT/) - (*The NLP/NER Toolkit*) - A tool that automates the extraction of categorised named entities from the unstructured information encoded in the source documents, using diverse NLP tools and NER models.
 - [LoRiS](https://github.com/WSE-research/LoRiS-LLM-generated-Representations-of-SPARQL-queries) generated natural-language representations of SPARQL queries over Wikidata and DBpedia.
+- [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - Apache-2.0 INT8 ONNX model extracting typed entities, directional relations, and W3C Schema.org JSON-LD graphs with exact character offsets in Python and Java 17+.
 
 ## IIIF
 - [IIIF](https://iiif.io/)
