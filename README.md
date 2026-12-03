@@ -493,6 +493,7 @@ ARCHIVE - inactive projects or old academic projects that may lack soruce code
 - [Sparklis](https://github.com/sebferre/sparklis) - natural language query builder to explore and query endpoints with all the power of SPARQL yet without any knowledge of SPARQL.
 - [json-rql](https://json-rql.org/) - SPARQL with a JSON-LD super-set syntax (like GraphQL for the semantic web)
 - [yasgui-table-plugin](https://github.com/Matdata-eu/yasgui-table-plugin) - Results table for MatGUI and YASGUI with virtual scrolling, search and filtering that stays fast on tens of thousands of rows.
+- [sqlib](https://github.com/recalcitrantsupplant/sqlib) - Store versioned, parameterised SPARQL queries and run them from a web UI, REST API or MCP server, with tests, benchmarks and SQL-to-RDF ETL.
 
 ## Benchmarks
 
