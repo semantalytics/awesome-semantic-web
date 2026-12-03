@@ -473,6 +473,7 @@ ARCHIVE - inactive projects or old academic projects that may lack soruce code
 - [spanqit](https://github.com/anqit/spanqit) - Java-based SPARQL query generator.
 - [squebi](https://github.com/tkurz/squebi) - Squebi is a SPARQL editor and SPARQL result visualizer.
 - [zeppelin-sparql](https://github.com/nick-manasys/zeppelin-sparql) - Zeppelin sparql interpreter.
+- [wikidata-entity-knowledge-graph-mcp](https://github.com/theluckystrike/wikidata-entity-knowledge-graph-mcp) - Connects AI assistants directly to Wikidata entity search, structured claims, and live SPARQL queries with zero API keys.
 - [SAFE](https://github.com/yasarkhangithub/SAFE)
 - [Sparql-cli](https://github.com/lambdamusic/Sparql-cli) - Command line API for SPARQL.
 - [snap-sparql-query](https://github.com/protegeproject/snap-sparql-query)
