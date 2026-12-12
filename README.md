@@ -1271,6 +1271,7 @@ OS - OpenSource
 - [sparql-formatter](https://github.com/Matdata-eu/sparql-formatter) - SPARQL 1.2 query and update formatter that keeps comments where you put them, a drop-in replacement for spfmt.
 * [Teamboard](https://termboard.com/start/) - Browser-based powerful and intuitive tool for creating and managing visual diagrams.
 * [rdf-label-cache](https://label-cache-demo.dhabgood.workers.dev/) - Globally distributed, edge-cached HTTP service that resolves human-readable labels for RDF IRIs (Cloudflare Worker + R2); ships a maintained public seed for RDF, RDFS, OWL, SKOS, DCTERMS, DCAT, and Schema.org.
+* [Schema Markup Generator](https://tools.thecitedbrand.com/schema-markup-generator/) - Free JSON-LD schema generator for 16 schema types with live preview, runs fully in the browser with no signup.
 
 
 ## Integrations
