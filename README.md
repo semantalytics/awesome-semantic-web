@@ -1440,6 +1440,7 @@ See https://github.com/validatingrdf/validatingrdf.github.io/wiki/Updated-list-o
 - [rabel](https://github.com/linkeddata/rabel) - Program for reading and writing linked data in various formats.
 - [csvw-template](https://github.com/edsu/csvw-template) - Document the semantics of your csv file.
 - [jsonld-java](https://github.com/jsonld-java/jsonld-java) - JSON-LD implementation for Java.
+- [Akii Schema Markup Generator](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/schema-markup/SKILL.md) - Claude Code skill for generating and checking Schema.org JSON-LD for a single page or file.
 - [Luzzu](https://github.com/Luzzu/Framework/) - A scalable and extensible Linked Data quality assessment framework.
 - [odmtp-tpf](https://github.com/benjimor/odmtp-tpf) - Triple pattern matching over non-RDF datasources with inference .
 - [motools](https://github.com/motools) - Music ontology tools
