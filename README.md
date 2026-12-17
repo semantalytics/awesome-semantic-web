@@ -810,6 +810,7 @@ OS - OpenSource
 - [Agrafe](https://agrafe.dolfin.fr) - Web IDE for Dolfin ontologies with live diagnostics, explainable rule reasoning, SPARQL, git sync and an MCP server, which deploys each project as a hosted RDF read/write API.
 - [LinkML-Scala](https://github.com/NeverBlink-OSS/linkml-scala) – fast, portable (JS/JVM/native), and robust implementation of [LinkML](https://linkml.io/).
 - [Dolfin](https://www.dolfin.fr) - Open-source ontology language with a compact syntax for classes, properties and rules that compiles to OWL/RDF, with a Rust parser, Python bindings and an online playground.
+- [COSMO DataMind](https://github.com/cosmoplat-opensource/cosmo-datamind) - Builds ontologies from relational databases with reviewable evidence for each relationship, exports OWL/RDF, and uses them to check text-to-SQL.
 
 ## Reasoners
 
