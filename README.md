@@ -1184,6 +1184,7 @@ OS - OpenSource
 - [permid](http://permid.org) - PermID: Connecting Data to the World.
 - [wikidata](http://wikidata.org) - Wikidata is a free and open knowledge base that can be read and edited by both humans and machines.
 - [Human Lineage](https://humanlineage.org) - Genealogical knowledge graph of historical people linked to Wikidata, VIAF and GND identifiers, modelled on GEDCOM-X; open data dump on [Zenodo](https://doi.org/10.5281/zenodo.23284943) (CC BY-SA 4.0).
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Multilingual medical and healthcare career knowledge graph mapped to Schema.org JSON-LD entities (`/api/graph.json`), exposed via a read-only MCP tool (`get_medical_knowledge_graph`), and archived on [Zenodo](https://doi.org/10.5281/zenodo.25181432) (CC-BY-4.0).
 - [lod-cloud](https://lod-cloud.net) - The Linked Open Data Cloud.
 
 ## IoT
