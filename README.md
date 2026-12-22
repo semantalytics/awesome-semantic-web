@@ -1185,6 +1185,7 @@ OS - OpenSource
 - [wikidata](http://wikidata.org) - Wikidata is a free and open knowledge base that can be read and edited by both humans and machines.
 - [Human Lineage](https://humanlineage.org) - Genealogical knowledge graph of historical people linked to Wikidata, VIAF and GND identifiers, modelled on GEDCOM-X; open data dump on [Zenodo](https://doi.org/10.5281/zenodo.23284943) (CC BY-SA 4.0).
 - [lod-cloud](https://lod-cloud.net) - The Linked Open Data Cloud.
+- [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) - Clinical guideline and WHO ATC drug-drug interaction knowledge graph (34,658 RDF/SKOS triples across 7,536 ATC codes) with W3C DCAT JSON-LD catalog and deterministic Datalog rules (CC BY 4.0).
 
 ## IoT
 
