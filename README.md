@@ -1243,7 +1243,7 @@ OS - OpenSource
 - [rdf-compare](https://github.com/Matdata-eu/rdf-compare) - Fast CLI that diffs two RDF files into an RDF dataset with one named graph per side, and shows the difference in a web view.
 - [grlc](https://github.com/CLARIAH/grlc) - Web APIs from SPARQL queries.
 - [Openlink Structured Data Sniffer](http://osds.openlinksw.com/) - Browser extension for Google Chrome, Microsoft Edge, Mozilla Firefox, Opera, and Vivaldi that unveils structured metadata embedded within HTML documents and web pages.
-- [Geordy Schema Validator](https://geordy.ai/tools/schema-validator) - Free web tool that reads every JSON-LD block on a page, or pasted JSON-LD, and checks its type and required properties against Schema.org, with a suggested fix for each error.
+- [Geordy Schema Validator](https://geordy.ai/tools/schema-validator) - Free web tool where an AI model reviews the Schema.org JSON-LD in a page's HTML, or pasted JSON-LD, and suggests fixes. A review, not a rule-based validator.
 - [ShacShifter](https://github.com/AKSW/ShacShifter) - Shapes Constraint Language (SHACL) to various other format.
 - [prefix.cc](https://prefix.cc) - namespace lookup for RDF developers
 - [rdf2rdf](https://github.com/knakk/rdf2rdf) - Tool for converting between different RDF serialization formats.
