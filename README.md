@@ -1164,6 +1164,7 @@ OS - OpenSource
 - [metabase-sparql-driver](https://github.com/jhisse/metabase-sparql-driver) - Build charts and dashboards from any SPARQL endpoint in Metabase, using its visual query builder or native SPARQL queries.
 - [ttl3d](https://github.com/soheilabadifard/TTL_to_3D) - Turns RDF files or a SPARQL CONSTRUCT result into one self-contained HTML page with 3D and 2D graph views, legend filters and node cards; slices large graphs and works offline.
 - [Owlograf](https://owlograf.dolfin.fr) - Interactive graph explorer and editor for Dolfin ontologies, where concepts and properties are drawn directly on the graph.
+- [Leurn Ontology Viewer](https://viewer.leurn.co) - Zero-upload, offline-enforced browser visualizer for OWL 2, Turtle, RDF/XML, JSON-LD, and Manchester syntax with 2D/3D BFO 2020 strata, interactive object-property edges, and contextual disjointness views.
 
 ## Data Cube
 
